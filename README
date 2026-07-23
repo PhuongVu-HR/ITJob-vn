@@ -1,0 +1,217 @@
+# ITJob-vn
+
+A community-driven repository for sharing high-quality IT job opportunities in Vietnam.
+
+Our goal is to help developers discover great companies while encouraging employers to publish transparent, detailed, and high-quality job descriptions.
+
+---
+
+## Who can post?
+
+- Individual recruiters
+- Startup founders
+
+All job posts should follow the template below.
+
+---
+
+## Job Categories
+
+- Backend
+- Frontend
+- Fullstack
+- Mobile (iOS, Android, React Native, Flutter)
+- QA/QC
+- DevOps
+- Cloud Engineer
+- Data Engineer
+- Data Analyst
+- AI / Machine Learning
+- Business Analyst
+- Project Manager
+- Product Manager
+- UI/UX Designer
+- Security Engineer
+- Embedded Engineer
+- Blockchain
+- Game Developer
+
+---
+
+## Locations
+
+- Ho Chi Minh City
+- Hanoi
+- Da Nang
+- Remote
+- Hybrid
+
+---
+
+## Employment Type
+
+- Full-time
+- Contract
+- Part-time
+- Internship
+- Freelance
+
+---
+
+# How to post a job
+
+Create a new Issue using the Job Template.
+
+Title format
+
+```
+[Location] - [Position] - [Package] - [Employment Type]
+```
+
+Example
+
+```
+Hanoi - Senior Backend Engineer - Up to 3000$ - Full-time
+```
+
+---
+
+# Job Template
+
+```markdown
+# Company
+
+Company introduction.
+
+---
+
+## Position
+
+Senior React Native Developer
+
+## Location
+
+Ho Chi Minh City
+
+Hybrid (3 days onsite)
+
+## Salary
+
+35M - 55M VND
+
+## Employment Type
+
+- Full-time
+
+## Tech Stack
+
+- React Native
+- TypeScript
+- Redux Toolkit
+- Firebase
+- REST API
+
+## Requirements
+
+- 4+ years React Native
+- TypeScript
+- Git
+- English communication
+
+## Responsibilities
+
+- Build new features
+- Review code
+- Work with Product Owner
+
+## Benefits
+
+- Performance bonus
+- MacBook
+- Premium Healthcare
+- Annual leave
+- Training budget
+
+## Recruitment Process
+
+1. HR Interview
+2. Technical Interview
+3. Final Interview
+
+## Contact
+
+Company Website:
+
+Recruiter:
+
+Email:
+
+LinkedIn:
+```
+
+---
+
+# Rules
+
+- Write in English or Vietnamese.
+- Salary range is encouraged.
+- Remote/Hybrid/Onsite must be specified.
+- No spam.
+- One issue per position.
+- Closed positions should be marked as **Closed**.
+
+---
+
+# Repository Structure
+
+```
+ITJob-vn/
+
+README.md
+
+.github/
+│
+├── ISSUE_TEMPLATE/
+│     backend.md
+│     frontend.md
+│     mobile.md
+│     qa.md
+│     data.md
+│     general.md
+│
+└── pull_request_template.md
+
+jobs/
+│
+├── backend/
+├── frontend/
+├── mobile/
+├── qa/
+├── data/
+├── devops/
+├── ai/
+└── uiux/
+
+companies/
+
+resources/
+
+LICENSE
+```
+
+---
+
+# Contribution
+
+We welcome contributions!
+
+- Submit new job opportunities
+- Improve templates
+- Report outdated listings
+- Suggest new categories
+
+---
+
+## License
+
+MIT
